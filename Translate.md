@@ -19,7 +19,7 @@
 | `to_lang` | string | no | `english` | Target language |
 | `from_lang` | string | no | `auto` | Source language |
 
-If `text` is omitted, the command opens a modal instead of translating: it has fields for the text, source language and target language. This is handy for longer text than fits comfortably in chat.
+If `text` is omitted, the command opens a modal instead of translating: it has fields for the text, source language, and target language. This is handy for longer text than fits comfortably in chat.
 
 ### Message command
 

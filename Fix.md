@@ -15,7 +15,7 @@
 |---|---|---|---|
 | `link` | string | yes | The link to fix and sanitise |
 
-Songbird extracts every URL from the input, fixes each one and posts the results as separate link messages.
+Songbird extracts every URL from the input, fixes each one, and posts the results as separate link messages.
 
 ## What "fixing" means
 
@@ -36,7 +36,7 @@ The default configuration ships with:
 | `tiktok.com` | `d.tiktokez.com` | Follows the redirect first, then cleans |
 | `facebook.com` | `facebed.com` | Trackers stripped, keeps `fbid` |
 | `threads.com` | `fixthreads.seria.moe` | — |
-| `youtube.com`, `youtu.be` | unchanged | Keeps `t`, `v` and `list`; strips other parameters |
+| `youtube.com`, `youtu.be` | unchanged | Keeps `t`, `v`, and `list`; strips other parameters |
 | any other domain | unchanged | The wildcard `*` rule strips all query parameters |
 
 ## Gallery pagination
@@ -63,7 +63,7 @@ Automatic fixing requires the bot to have **Manage Messages** and a role above t
 
 - Wrap a link in `<...>` to suppress its embed; automatic fixing ignores angle-bracketed links. `/fix` still processes a link you pass explicitly.
 - If a site is not in `[links]`, the wildcard rule still strips its query parameters.
-- Self-hosters can add domains, change the swap target or disable auto-fix with `chat = false`.
+- Self-hosters can add domains, change the swap target, or disable auto-fix with `chat = false`.
 
 ## Related
 

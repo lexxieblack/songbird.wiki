@@ -20,19 +20,19 @@ The `query` field has autocomplete. Start typing and pick a command (`/chat`) or
 
 ## The menu
 
-The root page shows Songbird's banner, a row of links and the command categories:
+The root page shows Songbird's banner, a row of links, and the command categories:
 
 - **🤖 AI** — Chat, Quick Chat, Summary, Manage, Export
 - **🛠️ Tools** — Translate, Wolfram Alpha, Convert, Fix, File, Ping
 - **ℹ️ Bot** — Help, About, Feedback
 - **🛡️ Moderation** — Blackwall
 
-Pick a category to see one row per command with a short description. Pick a command to see its full details: description, usage, options, examples and notes. Every page has a back button, and category pages have a select to jump to another category.
+Pick a category to see one row per command with a short description. Pick a command to see its full details: description, usage, options, examples, and notes. Every page has a back button, and category pages have a select to jump to another category.
 
 ## How it works
 
-- The descriptions, option names and usage lines are read from the registered slash commands at runtime, so they cannot fall out of sync with the bot.
-- A small hand-written layer adds per-command emoji, examples and tips.
+- The descriptions, option names, and usage lines are read from the registered slash commands at runtime, so they cannot fall out of sync with the bot.
+- A small hand-written layer adds per-command emoji, examples, and tips.
 - Bot-owner commands are deliberately hidden.
 - Because the menu is generated from the current command list, new commands appear automatically (with a fallback emoji and no custom notes).
 
@@ -44,7 +44,7 @@ Pick a category to see one row per command with a short description. Pick a comm
 
 ## Tips
 
-- Use the autocomplete: it accepts command names, slash-command labels and category names.
+- Use the autocomplete: it accepts command names, slash-command labels, and category names.
 - The ❌ button closes the menu.
 - This wiki is the same reference with extra detail that would not fit in Discord.
 

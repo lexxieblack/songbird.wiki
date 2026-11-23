@@ -26,7 +26,7 @@ No options.
 | **Privacy** | `bot.source_code_url` + `/blob/main/PRIVACY.md` |
 | **Terms** | `bot.source_code_url` + `/blob/main/TERMS.md` |
 
-Buttons are disabled when the matching URL is not configured. The Issues, Privacy and Terms links are derived from the source URL, so a self-hosted instance points at its own repository.
+Buttons are disabled when the matching URL is not configured. The Issues, Privacy, and Terms links are derived from the source URL, so a self-hosted instance points at its own repository.
 
 ## Tips
 

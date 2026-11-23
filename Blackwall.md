@@ -1,4 +1,4 @@
-> Turn the current channel into a honeypot that catches unauthorised bots and prevents raiders from lingering. Anyone who posts there without permission is logged, warned, kicked or banned.
+> Turn the current channel into a honeypot that catches unauthorised bots and prevents raiders from lingering. Anyone who posts there without permission is logged, warned, kicked, or banned.
 
 - **Category:** 🛡️ Moderation
 - **Works in:** servers only
@@ -11,16 +11,16 @@
 /blackwall
 ```
 
-Run it in the channel you want to use as the honeypot. No options — the panel configures the current channel, its log channel, allowed roles and the punishment.
+Run it in the channel you want to use as the honeypot. No options — the panel configures the current channel, its log channel, allowed roles, and the punishment.
 
 ## The panel
 
 | Setting | What it does |
 |---|---|
-| **Channel** | Sets the current channel as the blackwall, or removes it. Setting a channel checks the bot's permissions first: View Channel, Send Messages and Ban Members. |
+| **Channel** | Sets the current channel as the blackwall, or removes it. Setting a channel checks the bot's permissions first: View Channel, Send Messages, and Ban Members. |
 | **Log Channel** | Sets the current channel as the log destination, or removes it. Requires View Channel and Send Messages. |
 | **Allowed Roles** | Roles that may post in the blackwall without being punished. Leave empty to allow administrators only. |
-| **Punishment** | What happens to a caught user: **Log**, **Warn**, **Kick** or **Ban**. Default: **Ban**. |
+| **Punishment** | What happens to a caught user: **Log**, **Warn**, **Kick**, or **Ban**. Default: **Ban**. |
 | **Trigger Count** | Number of successful punishments since the blackwall was created. |
 | **Default Message** | Posts the configured warning message into the blackwall channel. Disabled until a channel is set. |
 
@@ -44,13 +44,13 @@ The triggering message is deleted after the punishment is applied (requires **Ma
 | **Kick** | Kicks the user with the reason "Blackwall honeypot - unauthorised bot detection". |
 | **Ban** | Bans the user with the same reason and deletes their messages from the last day. |
 
-Successful warn, kick and ban punishments increment the trigger count and write an audit-log entry.
+Successful warn, kick, and ban punishments increment the trigger count and write an audit-log entry.
 
 ## The log
 
 If a log channel is set, every trigger posts a panel containing:
 
-- User mention, username and avatar
+- User mention, username, and avatar
 - Account age and server join time
 - Roles
 - The triggering message content

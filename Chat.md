@@ -1,4 +1,4 @@
-> Talk with Songbird. She remembers the conversation, knows your display name and can pull in current information from the web.
+> Talk with Songbird. She remembers the conversation, knows your display name, and can pull in current information from the web.
 
 - **Category:** 🤖 AI
 - **Works in:** servers and DMs
@@ -18,7 +18,7 @@
 ## How it works
 
 - Every `/chat` call loads your private conversation from PostgreSQL and sends the newest messages back to the model as context. The window is `llm.message_count` (default: **30**).
-- Your display name, username, the server name and the channel name are included in the system prompt, so she can refer to where you are.
+- Your display name, username, the server name, and the channel name are included in the system prompt, so she can refer to where you are.
 - The model has **Google Search grounding** enabled, which is why she can sometimes answer questions about recent events.
 - In DMs and @mention conversations, replying to a message includes the referenced message as context. `/chat` itself only sends the text you pass, so quote the message in the option if you need it there.
 - Songbird saves both your message and her reply. If the model returns an empty answer, nothing is saved and no reply is posted.

@@ -36,7 +36,7 @@
 
 ## Tips
 
-- Phrase the query the way you would on wolframalpha.com. Units, dates and equations all work.
+- Phrase the query the way you would on wolframalpha.com. Units, dates, and equations all work.
 - The image uses Wolfram's light theme; it stays readable on both Discord themes.
 - If the bot is self-hosted without a Wolfram key, the command will fail — tell the operator.
 

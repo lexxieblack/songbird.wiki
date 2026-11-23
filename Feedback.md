@@ -26,7 +26,7 @@ If feedback is not configured on the instance, the command replies "Feedback is 
 
 - **Bugs:** what you did, what you expected, what actually happened. Include the command and any error text.
 - **Feature requests:** the problem you are trying to solve, not just the feature name.
-- **Abuse or safety concerns:** server name, user IDs and timestamps help.
+- **Abuse or safety concerns:** server name, user IDs, and timestamps help.
 
 ## Notes
 
@@ -37,7 +37,7 @@ If feedback is not configured on the instance, the command replies "Feedback is 
 ## Tips
 
 - For public, trackable bugs, the GitHub issues page is often better than a one-off message.
-- Do not include passwords, tokens or other secrets in feedback.
+- Do not include passwords, tokens, or other secrets in feedback.
 
 ## Related
 
