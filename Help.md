@@ -1,0 +1,54 @@
+> Browse every command Songbird offers, without leaving Discord.
+
+- **Category:** ℹ️ Bot
+- **Works in:** servers and DMs
+- **Visibility:** ephemeral — only you see the menu
+- **Source of truth:** generated from the bot's live command registry
+
+## Usage
+
+```text
+/help
+/help query:<command or category>
+```
+
+| Option | Type | Required | Description |
+|---|---|---|---|
+| `query` | string | no | Jump straight to a command or category |
+
+The `query` field has autocomplete. Start typing and pick a command (`/chat`) or a category (`Tools`).
+
+## The menu
+
+The root page shows Songbird's banner, a row of links and the command categories:
+
+- **🤖 AI** — Chat, Quick Chat, Summary, Manage, Export
+- **🛠️ Tools** — Translate, Wolfram Alpha, Convert, Fix, File, Ping
+- **ℹ️ Bot** — Help, About, Feedback
+- **🛡️ Moderation** — Blackwall
+
+Pick a category to see one row per command with a short description. Pick a command to see its full details: description, usage, options, examples and notes. Every page has a back button, and category pages have a select to jump to another category.
+
+## How it works
+
+- The descriptions, option names and usage lines are read from the registered slash commands at runtime, so they cannot fall out of sync with the bot.
+- A small hand-written layer adds per-command emoji, examples and tips.
+- Bot-owner commands are deliberately hidden.
+- Because the menu is generated from the current command list, new commands appear automatically (with a fallback emoji and no custom notes).
+
+## Examples
+
+- `/help` — open the main menu
+- `/help query:chat` — jump directly to the Chat page
+- `/help query:tools` — open the Tools category
+
+## Tips
+
+- Use the autocomplete: it accepts command names, slash-command labels and category names.
+- The ❌ button closes the menu.
+- This wiki is the same reference with extra detail that would not fit in Discord.
+
+## Related
+
+- [About](https://github.com/lexxieblack/songbird/wiki/About)
+- [Feedback](https://github.com/lexxieblack/songbird/wiki/Feedback)

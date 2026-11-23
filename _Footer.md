@@ -1,0 +1,1 @@
+Songbird is open source — [source](https://github.com/lexxieblack/songbird) · [issues](https://github.com/lexxieblack/songbird/issues) · [privacy](https://github.com/lexxieblack/songbird/blob/main/PRIVACY.md) · [terms](https://github.com/lexxieblack/songbird/blob/main/TERMS.md)
