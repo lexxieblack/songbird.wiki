@@ -2,7 +2,7 @@
 
 **Songbird** is a Discord bot built around **Song So Mi — Songbird** from *Cyberpunk 2077*. She chats with memory, fixes social media links, translates, converts currencies, answers Wolfram Alpha queries, and runs a honeypot channel for stray bots. Her personality is dry, sarcastic, and a little unfiltered; the system prompt is configurable by whoever hosts her.
 
-This wiki is the detailed reference for every user-facing command. It covers more than the in-Discord `/help` menu: what each command actually does, every option, examples, and the caveats worth knowing.
+This wiki is the detailed reference for every command Songbird offers, including the owner-only management commands. It covers more than the in-Discord `/help` menu: what each command actually does, every option, examples, and the caveats worth knowing.
 
 ## Start chatting
 
@@ -41,11 +41,15 @@ Quick, stateless questions work too: `/quickchat question:<text>` answers withou
 
 - [Blackwall](https://github.com/lexxieblack/songbird/wiki/Blackwall)
 
+### 🔒 Management (owner only)
+
+- [Management](https://github.com/lexxieblack/songbird/wiki/Management)
+
 ## Before you use Songbird
 
 - Slash commands work in servers and DMs unless a page says otherwise.
 - `/blackwall` requires server administrator permissions.
-- Bot-owner commands (`/ban-user`, `/ban-guild`, and friends) are intentionally not listed here or in `/help`.
+- Bot-owner commands (`/ban-user`, `/ban-guild`, and the other management commands) are hidden from `/help`; they are documented on the [Management](https://github.com/lexxieblack/songbird/wiki/Management) page.
 - Songbird's replies are sent through a shared message splitter: long answers arrive in several messages, and large code blocks are attached as files.
 
 ## Links

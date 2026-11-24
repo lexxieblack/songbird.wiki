@@ -52,3 +52,4 @@ Pick a category to see one row per command with a short description. Pick a comm
 
 - [About](https://github.com/lexxieblack/songbird/wiki/About)
 - [Feedback](https://github.com/lexxieblack/songbird/wiki/Feedback)
+- [Management](https://github.com/lexxieblack/songbird/wiki/Management) (owner only, not in this menu)

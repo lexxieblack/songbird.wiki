@@ -28,3 +28,7 @@
 **🛡️ Moderation**
 
 - [Blackwall](https://github.com/lexxieblack/songbird/wiki/Blackwall)
+
+**🔒 Management**
+
+- [Management](https://github.com/lexxieblack/songbird/wiki/Management)
