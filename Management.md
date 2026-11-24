@@ -1,9 +1,9 @@
 > Ban a user or a whole server from using Songbird, and inspect the ban lists. These are maintenance commands for whoever hosts the bot.
 
 - **Category:** 🔒 Management
-- **Works in:** servers and DMs
+- **Works in:** only the server set by `BOT__MANAGEMENT_GUILD_ID` (`BotSettings.management_guild_id`) — the commands are not registered in DMs or any other server
 - **Requires:** the bot owner (`bot.owner_id`)
-- **Scope:** global by default, or only in `bot.management_guild_id` when that is set
+- **Scope:** guild commands, synced to that one server; global only when the setting is unset
 - **Hidden from:** `/help` and the command list, by design
 
 Not to be confused with [`/manage`](https://github.com/lexxieblack/songbird/wiki/Manage), which wipes or edits *your own* chat memory.
@@ -57,7 +57,7 @@ The `reason` is for your own records only; the target is never told.
 
 `/list-user-bans` and `/list-guild-bans` post a red embed with one line per entry: the ID, the reason if one was given, and when the ban was created (UTC). An empty list replies "No users are currently banned." or "No guilds are currently banned."
 
-These replies are **not ephemeral**, so run them in a channel you are happy to post in.
+These replies are **not ephemeral**, so they post in whatever channel of the management server you run them in. Pick a private one.
 
 ## Errors
 
@@ -71,8 +71,9 @@ These replies are **not ephemeral**, so run them in a channel you are happy to p
 ## Notes
 
 - Only the account in `bot.owner_id` passes the owner check. With no owner configured, nobody can run these commands.
-- Both lists live in the `management` schema and survive restarts and redeploys.
-- With `bot.management_guild_id` set, the six commands are registered in that guild only, so they appear instantly instead of waiting for a global command sync. Without it, they are global.
+- `BOT__MANAGEMENT_GUILD_ID` in `.env` (or `bot.management_guild_id`) fixes which server gets the six commands. Guild commands are registered there only, which is why they do not appear anywhere else and why they sync instantly instead of waiting for the global command sync. It is read at startup, so restart after changing it.
+- Without that setting the commands are global, and only the owner can see or use them anyway.
+- Both ban lists live in the `management` schema (`management.user_ban`, `management.guild_ban`), so they survive restarts and redeploys.
 - Ban records live only in the database, so `/unban-user` or `/unban-guild` is the only way to lift one.
 
 ## Related

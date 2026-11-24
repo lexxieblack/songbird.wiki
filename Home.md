@@ -49,7 +49,7 @@ Quick, stateless questions work too: `/quickchat question:<text>` answers withou
 
 - Slash commands work in servers and DMs unless a page says otherwise.
 - `/blackwall` requires server administrator permissions.
-- Bot-owner commands (`/ban-user`, `/ban-guild`, and the other management commands) are hidden from `/help`; they are documented on the [Management](https://github.com/lexxieblack/songbird/wiki/Management) page.
+- Bot-owner commands (`/ban-user`, `/ban-guild`, and the other management commands) are hidden from `/help` and only registered in the server set by `BOT__MANAGEMENT_GUILD_ID`; they are documented on the [Management](https://github.com/lexxieblack/songbird/wiki/Management) page.
 - Songbird's replies are sent through a shared message splitter: long answers arrive in several messages, and large code blocks are attached as files.
 
 ## Links
