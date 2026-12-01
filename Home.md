@@ -1,6 +1,6 @@
 ![Songbird command index](https://raw.githubusercontent.com/lexxieblack/songbird/main/assets/songbird_command_index.png)
 
-**Songbird** is a Discord bot built around **Song So Mi — Songbird** from *Cyberpunk 2077*. She chats with memory, fixes social media links, translates, converts currencies, answers Wolfram Alpha queries, and runs a honeypot channel for stray bots. Her personality is dry, sarcastic, and a little unfiltered; the system prompt is configurable by whoever hosts her.
+**Songbird** is a Discord bot built around **Song So Mi — Songbird** from *Cyberpunk 2077*. She chats with memory, fixes social media links, translates text and images, converts currencies, answers Wolfram Alpha queries, and runs a honeypot channel for stray bots. Her personality is dry, sarcastic, and a little unfiltered; the system prompt is configurable by whoever hosts her.
 
 This wiki is the detailed reference for every command Songbird offers, including the owner-only management commands. It covers more than the in-Discord `/help` menu: what each command actually does, every option, examples, and the caveats worth knowing.
 
