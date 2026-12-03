@@ -16,6 +16,7 @@
 - [Wolfram Alpha](https://github.com/lexxieblack/songbird/wiki/Wolfram-Alpha)
 - [Convert](https://github.com/lexxieblack/songbird/wiki/Convert)
 - [Fix](https://github.com/lexxieblack/songbird/wiki/Fix)
+- [Gif](https://github.com/lexxieblack/songbird/wiki/Gif)
 - [File](https://github.com/lexxieblack/songbird/wiki/File)
 - [Ping](https://github.com/lexxieblack/songbird/wiki/Ping)
 

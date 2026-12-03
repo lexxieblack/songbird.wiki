@@ -67,4 +67,5 @@ Automatic fixing requires the bot to have **Manage Messages** and a role above t
 
 ## Related
 
+- [Gif](https://github.com/lexxieblack/songbird/wiki/Gif)
 - [Help](https://github.com/lexxieblack/songbird/wiki/Help)

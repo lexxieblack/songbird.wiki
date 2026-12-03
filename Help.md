@@ -23,7 +23,7 @@ The `query` field has autocomplete. Start typing and pick a command (`/chat`) or
 The root page shows Songbird's banner, a row of links, and the command categories:
 
 - **🤖 AI** — Chat, Quick Chat, Summary, Manage, Export
-- **🛠️ Tools** — Translate, Wolfram Alpha, Convert, Fix, File, Ping
+- **🛠️ Tools** — Translate, Wolfram Alpha, Convert, Fix, Gif, File, Ping
 - **ℹ️ Bot** — Help, About, Feedback
 - **🛡️ Moderation** — Blackwall
 
