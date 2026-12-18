@@ -11,18 +11,19 @@
 ### Slash command
 
 ```text
-/translate text:<text> to_lang:<language> from_lang:<language>
+/translate [text:<text>] [image:<attachment>] to_lang:<language> from_lang:<language>
 ```
 
 | Option | Type | Required | Default | Description |
 |---|---|---|---|---|
 | `text` | string | no | — | The text to translate |
+| `image` | attachment | no | — | An image to translate instead of text |
 | `to_lang` | string | no | `english` | Target language |
 | `from_lang` | string | no | `auto` | Source language |
 
-If `text` is omitted, the command opens a form with fields for the text, source language, and target language. This is handy for longer text than fits comfortably in chat.
+If both `text` and `image` are omitted, the command opens a form with fields for the text, source language, and target language. This is handy for longer text than fits comfortably in chat. Supplying both `text` and `image` is rejected.
 
-The slash command translates text only. To translate an image, use the message command.
+An uploaded image is translated and returned as an attachment, just like the message command.
 
 ### Message command
 
@@ -46,8 +47,9 @@ The image comes back as an attachment named `translated.png` (or `translated.jpg
 
 ### Images
 
-- Songbird reads the image with Tesseract, translates every detected block in one request, and draws the translation over the original text. Flat backgrounds are matched to the surrounding colour; busy backgrounds get a dark plate, so the text stays legible.
-- Text is wrapped and shrunk to fit each block. Very small, decorative, or stylised text may be missed.
+- Songbird reads the image with Tesseract on its own host, groups text into lines and paragraphs, translates each paragraph in one request, then reconstructs the background behind the text and redraws the translation with matching colour, weight, and alignment. Flat and gradient backgrounds are rebuilt from surrounding pixels; textured backgrounds are inpainted locally.
+- Text is fitted to its box by shrinking and squeezing; single-line labels stay on one line. If the OCR mask is unreliable, the paragraph falls back to a dark plate with white text instead of sampling a bad colour.
+- Very small, decorative, outlined, or stylised text may be missed — some logo, banner, and caption text is not recognised by Tesseract.
 - Set the source language for short text, screenshots, and non-Latin scripts; auto-detection uses the configured packs that are installed on the host (`translation.ocr_languages`).
 - If a language pack is missing, Songbird says so and names the installed packs, for example: `The OCR language pack for swedish (swe) is not installed. Installed packs: eng, deu, jpn. Ask for it with /feedback.`
 - Images over 8 MB are rejected. Image translation is limited to one every 30 seconds per user.
@@ -60,6 +62,7 @@ The image comes back as an attachment named `translated.png` (or `translated.jpg
 - `/translate text:Bonjour from_lang:fr to_lang:de`
 - `/translate text:Hello world` — translates to English
 - `/translate` — opens the form
+- `/translate image:<screenshot> to_lang:de from_lang:en` — translates an uploaded image
 - Right-click a Swedish screenshot → **Apps** → **Translate**, source `swedish`, target blank
 - Right-click a message with a menu photo → **Apps** → **Translate**, target `japanese`
 - Right-click a message that is only `https://example.com/menu.png` → translate the linked image

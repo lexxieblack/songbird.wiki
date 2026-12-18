@@ -2,13 +2,11 @@
 
 [Home](https://github.com/lexxieblack/songbird/wiki)
 
-**🤖 AI**
+**🤖 LLM**
 
 - [Chat](https://github.com/lexxieblack/songbird/wiki/Chat)
 - [Quick Chat](https://github.com/lexxieblack/songbird/wiki/Quick-Chat)
 - [Summary](https://github.com/lexxieblack/songbird/wiki/Summary)
-- [Manage](https://github.com/lexxieblack/songbird/wiki/Manage)
-- [Export](https://github.com/lexxieblack/songbird/wiki/Export)
 
 **🛠️ Tools**
 
@@ -24,11 +22,25 @@
 
 - [Help](https://github.com/lexxieblack/songbird/wiki/Help)
 - [About](https://github.com/lexxieblack/songbird/wiki/About)
+- [Support](https://github.com/lexxieblack/songbird/wiki/Support)
 - [Feedback](https://github.com/lexxieblack/songbird/wiki/Feedback)
+
+**👤 Personal**
+
+- [User Settings](https://github.com/lexxieblack/songbird/wiki/User-Settings)
+
+**⚙️ Settings**
+
+- [Server Settings](https://github.com/lexxieblack/songbird/wiki/Server-Settings)
 
 **🛡️ Moderation**
 
 - [Blackwall](https://github.com/lexxieblack/songbird/wiki/Blackwall)
+
+**🎮 Games**
+
+- [Games](https://github.com/lexxieblack/songbird/wiki/Games)
+- [Transmission](https://github.com/lexxieblack/songbird/wiki/Transmission)
 
 **🔒 Management**
 

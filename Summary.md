@@ -1,9 +1,10 @@
-> Turn a wall of text into a short summary.
+> Turn a wall of text or a linked page into a short summary.
 
-- **Category:** 🤖 AI
+- **Category:** 🤖 LLM
 - **Works in:** servers and DMs
 - **History:** none — the text and summary are not stored
-- **Output:** truncated to Discord's 2,000-character message limit
+- **Output:** chunked at Discord's 2,000-character limit
+- **Input:** pasted text, a URL, or both
 
 ## Usage
 
@@ -13,28 +14,30 @@
 
 | Option | Type | Required | Description |
 |---|---|---|---|
-| `text` | string | no* | The text to summarise |
+| `text` | string | no* | The text or URL to summarise |
 
 \* The option is marked optional in Discord, but the command needs text to do anything. Running it without text produces no reply.
 
 ## How it works
 
-- The text is sent to the model with the dedicated summary prompt (`llm.summary_system_prompt`), which asks for a concise, neutral summary with no added opinion.
+- The text is sent to the model with the dedicated summary prompt (`llm.summary_prompt_path`), which asks for a concise, neutral summary with no added opinion.
 - It is a single model call: nothing is read from or written to a conversation.
-- The summary is capped at 2,000 characters; longer model output is truncated.
-- The model has Google Search grounding available, so it may use search for context.
-- Songbird does **not** fetch the contents of a URL itself. If you paste a link, the summary is based on the text you provide plus whatever the model can find through search.
+- If the input contains URLs, Songbird asks the model to read those pages as URL context. It does not use Google Search for summaries, so a link works by being read directly rather than searched for.
+- If a URL cannot be read, the command replies "I could not read that link." When only some links fail, the summary still arrives with a note such as `-# Could not read: https://example.com`.
+- Long summaries are split into several messages by the normal reply pipeline. Large code blocks may arrive as a file.
 
 ## Examples
 
 - `/summary text:Paste a long article or meeting transcript here...`
+- `/summary text:https://example.com/article`
 - `/summary text:Three engineers walk into a server room. The first says...`
 
 ## Tips
 
 - Summarise a specific section rather than a whole article if you want a tighter result.
-- For questions about the text, use `/quickchat` instead.
-- If you need the summary kept for later, copy it into a note — there is no history for this command.
+- For questions about the text, use `/quickchat` or `/chat` instead.
+- A paywalled or bot-blocked page may fail to load; paste the text instead.
+- There is no history, so copy the summary into a note if you need it later.
 
 ## Related
 

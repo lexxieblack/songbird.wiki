@@ -31,11 +31,12 @@ The default configuration ships with:
 | Domain | Becomes | Notes |
 |---|---|---|
 | `x.com`, `twitter.com` | `vxtwitter.com` | Trackers stripped, galleries paginated |
+| `bsky.app` | `fxbsky.app` | Trackers stripped |
 | `instagram.com` | `oginstagram.com` | Trackers stripped |
 | `reddit.com` | `vxreddit.com` | Trackers stripped |
 | `tiktok.com` | `d.tiktokez.com` | Follows the redirect first, then cleans |
 | `facebook.com` | `facebed.com` | Trackers stripped, keeps `fbid` |
-| `threads.com` | `fixthreads.seria.moe` | — |
+| `threads.net`, `threads.com` | `fixthreads.seria.moe` | — |
 | `youtube.com`, `youtu.be` | unchanged | Keeps `t`, `v`, and `list`; strips other parameters |
 | any other domain | unchanged | The wildcard `*` rule strips all query parameters |
 
@@ -49,9 +50,16 @@ In servers, Songbird watches messages for links to domains marked `chat = true` 
 
 - The original link embed is suppressed.
 - The fixed links are reposted as replies to the original message.
-- The first reposted link gets a **Restore** button (valid for 60 seconds) that restores the original embed and deletes the fixed messages.
+- The first reposted link gets a **Restore** button (valid for 60 seconds, author only) that restores the original embed and deletes the fixed messages.
 
-Automatic fixing requires the bot to have **Manage Messages** and a role above the message author. If it cannot suppress the original embed, it says so and continues. Edited messages are handled once via an edit listener.
+Automatic fixing requires the bot to have **Manage Messages** and a role above the message author. If it cannot suppress the original embed, it says so and continues:
+
+```text
+I couldn't remove the original message's link embed due to a missing permission.
+Missing 'Manage Messages' permission or my role isn't above the message's author's role.
+```
+
+If a message Songbird already fixed is edited, she removes the embed again. Links added later by an edit are left alone; send them as a new message or use `/fix`.
 
 ## Examples
 

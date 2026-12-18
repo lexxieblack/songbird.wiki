@@ -1,4 +1,4 @@
-> Turn a short video into a GIF, from a link or a file you upload.
+> Turn a short video or a still image into a GIF, from a link or a file you upload.
 
 - **Category:** 🛠️ Tools
 - **Works in:** servers and DMs
@@ -17,11 +17,15 @@
 | Option | Type | Required | Description |
 |---|---|---|---|
 | `link` | string | one of | Video link from a supported site |
-| `video` | attachment | one of | Or upload a video instead |
+| `video` | attachment | one of | Or upload a video or image |
 | `start` | integer | no | Seconds into the video to start (default `0`) |
 | `duration` | integer | no | GIF length in seconds (default `15`, maximum `30`) |
 
-Provide either `link` or `video`, not both. If you provide neither, Songbird replies: "Give me either a link or an uploaded video, not both."
+Provide either `link` or `video`, not both. If you provide neither, or both, Songbird replies:
+
+```text
+Give me either a link or an uploaded file, not both.
+```
 
 ## How it works
 
@@ -32,19 +36,34 @@ Provide either `link` or `video`, not both. If you provide neither, Songbird rep
 
 GIFs have no audio. The clip is converted on Songbird's host and deleted afterwards; nothing is stored.
 
+### Still images
+
+Upload an image and Songbird returns it as a single-frame GIF, which Discord's GIF picker can save as a favourite. `start` and `duration` are ignored for images, and images are not subject to the 30-second limit. The 100 MB source limit still applies.
+
 ## Examples
 
 - `/gif link:https://x.com/Songbird/status/123`
 - `/gif link:https://www.tiktok.com/@user/video/123`
 - `/gif link:https://www.youtube.com/watch?v=abc123 start:42 duration:5`
 - `/gif video:<attached clip>` with a short video attached
+- `/gif video:<attached image>` to turn a still into a GIF
+
+## Errors
+
+| Situation | Reply |
+|---|---|
+| Both inputs, or neither | "Give me either a link or an uploaded file, not both." |
+| Duration too long | "A GIF can be at most 30 seconds." |
+| Wrong file type | "That attachment isn't a video or an image." |
+| Source file too large | "That video is larger than the limit." or "That image is larger than the limit." |
+| Conversion failed | "GIF conversion failed." |
 
 ## Tips
 
 - `start` is keyframe-aligned, so the GIF can begin a second or two before the timestamp you asked for.
 - Long videos work best with an explicit `start`; only the requested window is downloaded.
 - If a clip still will not fit, shorten `duration`. Busy footage compresses worse than a static scene.
-- Instagram posts and age-restricted videos may fail because the platform requires a login. That is a hosting limitation, not a bug.
+- Instagram posts and age-restricted videos may fail because the platform requires a login. A `gif.cookies_file` can unlock some of them on a self-hosted instance.
 - `/fix` handles link embeds; `/gif` downloads and converts the video itself.
 
 ## Related
