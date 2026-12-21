@@ -13,6 +13,7 @@
 - [Translate](https://github.com/lexxieblack/songbird/wiki/Translate)
 - [Wolfram Alpha](https://github.com/lexxieblack/songbird/wiki/Wolfram-Alpha)
 - [Convert](https://github.com/lexxieblack/songbird/wiki/Convert)
+- [Search](https://github.com/lexxieblack/songbird/wiki/Search)
 - [Fix](https://github.com/lexxieblack/songbird/wiki/Fix)
 - [Gif](https://github.com/lexxieblack/songbird/wiki/Gif)
 - [File](https://github.com/lexxieblack/songbird/wiki/File)
@@ -21,6 +22,7 @@
 **ℹ️ Bot**
 
 - [Help](https://github.com/lexxieblack/songbird/wiki/Help)
+- [Changelog](https://github.com/lexxieblack/songbird/wiki/Changelog)
 - [About](https://github.com/lexxieblack/songbird/wiki/About)
 - [Support](https://github.com/lexxieblack/songbird/wiki/Support)
 - [Feedback](https://github.com/lexxieblack/songbird/wiki/Feedback)
